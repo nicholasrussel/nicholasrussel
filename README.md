@@ -1,13 +1,22 @@
 # Hi, I'm Nicholas 👋
 
-Mobile-first Fullstack Developer with 2+ years building production-grade apps in the insurance industry.
+Mobile-first Fullstack Developer with 2+ years of experience building production-grade internal tools in the insurance industry. Specialized in React Native with fullstack coverage across Next.js, Golang, PHP, and AWS serverless. Proven track record in scalable API and cross-platform app delivery within Agile teams.
 
 ## 🛠 Tech Stack
-**Mobile:** React Native (JS/TS)  
-**Frontend:** Next.js  
-**Backend:** Golang, PHP  
-**Cloud:** AWS Lambda, AWS S3, Firebase  
-**Database:** PostgreSQL, MySQL  
+**Languages & Frameworks**  
+Expert: React Native (JavaScript/TypeScript)  
+Proficient: Next.js, PHP, Python, Golang  
+Familiar: Java, HTML, CSS  
+
+**Databases**  
+Proficient: MySQL, PostgreSQL  
+Familiar: MariaDB, MongoDB  
+
+**Cloud & DevOps**  
+Proficient: AWS Lambda, AWS S3, Firebase, RESTful API Design, Git, GitHub  
+Familiar: Docker, GitLab  
+
+**Tools:** Android Studio, VS Code, Postman, DBeaver
 
 ## 🚀 Featured Projects
 - [RushFit](https://github.com/nicholasrussel/RushFit) — AI-powered fitness tracking app (Next.js · Go · Neon Postgres · Claude API)
